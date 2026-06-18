@@ -1,0 +1,69 @@
+# ============================================================
+# zotero-wiki · .gitignore
+# 项目性质：Obsidian vault + 航空航天科研知识库 + Claude skills
+# 依据：Obsidian 社区 gitignore 最佳实践
+# ============================================================
+
+# ----- Obsidian：机器特定状态与缓存（跨设备同步必须忽略）-----
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak
+.obsidian/workspace*.bak
+.obsidian/cache/
+# 插件本地数据（可能含 API key / 本地路径）
+.obsidian/plugins/*/data.json
+
+# Obsidian 回收站
+.trash/
+
+# ----- 私人草稿区（与项目无关，不纳入版本控制）-----
+reading-prompts/
+
+# ----- Claude Code：本地设置与凭证（机器特定）-----
+.claude/settings.local.json
+.claude/settings.local.json.bak
+.claude/.credentials.json
+.claude/.credentials*.json
+
+# ----- 操作系统临时/系统文件 -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ----- 编辑器 / IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.suo
+*.user
+
+# ----- 临时 / 日志 / 备份 -----
+*.tmp
+*.temp
+*.log
+*.bak
+
+# ----- 敏感信息（防御性，切勿提交）-----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets.json
+credentials.json
+
+# ----- 大型二进制（按需启用 Git LFS；取消注释以忽略论文 PDF/压缩包）-----
+# *.pdf
+# *.zip
+# *.tar.gz
+# *.7z

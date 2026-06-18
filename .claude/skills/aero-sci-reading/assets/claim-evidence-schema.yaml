@@ -1,0 +1,11 @@
+claim_evidence_matrix:
+  - claim_id: "C1"
+    claim_text: ""
+    source_location: ""
+    supporting_evidence:
+      - figure_or_table_or_equation: ""
+        description: ""
+    evidence_strength: "strong | medium | weak | insufficient"
+    sufficient: false
+    limitations: []
+    reviewer_question: ""

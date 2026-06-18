@@ -1,0 +1,20 @@
+equation_card:
+  equation_id: "Eq. (?)"
+  original_equation: ""
+  role: "definition | dynamics | kinematics | observation | control_law | optimization_objective | metric | other"
+  input_variables: []
+  output_variables: []
+  state_variables: []
+  parameters: []
+  units:
+    checked: false
+    notes: ""
+  physical_meaning: ""
+  assumptions: []
+  derivation_source: ""
+  derivation_steps: []
+  relation_to_previous_equations: ""
+  relation_to_next_equations: ""
+  innovation_judgment: "routine | adapted | novel | unclear"
+  beginner_explanation: ""
+  reviewer_concerns: []
